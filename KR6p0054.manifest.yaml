@@ -24,7 +24,7 @@ editions:
 - short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6p0054_000.yaml, hash: 'sha256:6a258f14aff81b6460fa2054ee3fef8f020016b4debc6e39a4c50ec8abddec2d'}
+  - {seq: 0, filename: KR6p0054_000.yaml, hash: 'sha256:c2becc1ef020cc8b7d9ea59d4c5e4dfc5382c4785b74c704cab4f02ef73b8cbe'}
   - {seq: 1, filename: KR6p0054_001.yaml, hash: 'sha256:0d0bad4241eff5dc4ab375457296dd6fd9ee4546f9bab2fc377127a4bd5293ef'}
   - {seq: 2, filename: KR6p0054_002.yaml, hash: 'sha256:0d830d73c904b81eb90a5eb5e7ac9b9fc397591c1498170b63a269bf21b16226'}
   - {seq: 3, filename: KR6p0054_003.yaml, hash: 'sha256:8af0dc107318dee3e08ff291e432402a3f0a6a77cac4ea5b43be1efe3324e9be'}
@@ -36,7 +36,7 @@ assets:
   - {seq: 9, filename: KR6p0054_009.yaml, hash: 'sha256:d10cdc817de76106313fefe0d9f88cca4c278c6b336e6769b1ab98300e2e0876'}
   - {seq: 10, filename: KR6p0054_010.yaml, hash: 'sha256:6641eb8b68b7b8e81bab541cf325e4dc2bdfa6006b9a123d1106605d92ce9d4b'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6p0054_000.markers.yaml, hash: 'sha256:f5a2f33584b6dd3dce9d63393ad2dcf8ae621a20f8e7b1670062ac1e9877b166'}
+  - {seq: 0, role: markers, filename: assets/KR6p0054_000.markers.yaml, hash: 'sha256:b95e300a2bfd2bd673f27a0e38eb5f79b70c25fda2361a2602e4b1d1cf894895'}
   - {seq: 1, role: markers, filename: assets/KR6p0054_001.markers.yaml, hash: 'sha256:12d424a098a208abbe4629eb796d666af77c898a0dc157e90f415b939d4fbfca'}
   - {seq: 2, role: markers, filename: assets/KR6p0054_002.markers.yaml, hash: 'sha256:833e1911202e4aa6a311dd9ae39217967c70c55b5bd3109e0c695d57a9b865ff'}
   - {seq: 3, role: markers, filename: assets/KR6p0054_003.markers.yaml, hash: 'sha256:c1c9c0e69992a3c23a171fd8c46e5c449ce03779af30e267b53f6cc8143955a4'}
@@ -52,7 +52,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0054_T_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 蓮宗寶鑑序
@@ -62,7 +62,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0054_T_000-mulu-2
     span:
-    - front
+    - body
     - 531
     - 531
   label: 廬山東林禪寺蓮宗善法祖堂勸修淨業
@@ -72,7 +72,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0054_T_000-mulu-3
     span:
-    - front
+    - body
     - 2895
     - 2895
   label: 廬山蓮宗寶鑑綱目
@@ -82,7 +82,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0054_T_000-mulu-4
     span:
-    - front
+    - body
     - 2980
     - 2980
   label: 目錄
@@ -1682,7 +1682,7 @@ table_of_contents:
   label: 淮陽曉山和尚勸修淨業箴
   type: mulu
   level: 1
-hash: sha256:d24bbee835983e5943f1f05727f7f4d20383c50af38c037e1dbd698b7c7c2ce6
+hash: sha256:a5d2f8155f7859a0b40241d9b46b0675a4f846847f7d6119d296286e775fc973
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
